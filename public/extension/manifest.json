@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "MetaBlock: Mass Account Blocker",
+  "version": "1.0.0",
+  "description": "Mass block accounts on Threads, Instagram, and Facebook.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.threads.net/*",
+        "https://www.instagram.com/*",
+        "https://www.facebook.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

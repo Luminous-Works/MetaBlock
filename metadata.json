@@ -1,0 +1,5 @@
+{
+  "name": "MetaBlock: Mass Account Blocker",
+  "description": "A comprehensive tool and browser extension template for mass-blocking accounts on Threads, Instagram, and Facebook. Manage block lists and generate automation scripts.",
+  "requestFramePermissions": []
+}
